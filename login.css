@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  animation: backgroundAnimation 10s infinite alternate; /* Nova linha: animação de fundo */
+}
+
+@keyframes backgroundAnimation {
+  0% {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+  }
+  50% {
+      background: linear-gradient(135deg, #2575fc, #6a11cb);
+  }
+  100% {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+  }
+}
+
+.login-container {
+  width: 300px;
+  background: linear-gradient(135deg, #f3f3f3, #e0e0e0);
+  padding: 20px;
+  border-radius: 20px; /* Aumenta o raio da borda */
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+  animation: loginAnimation 5s infinite alternate; /* Nova linha: animação de login */
+}
+
+@keyframes loginAnimation {
+  0% {
+      transform: translateY(-10px);
+  }
+  100% {
+      transform: translateY(10px);
+  }
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px; /* Aumenta o padding */
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 8px; /* Aumenta o raio da borda */
+  transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 14px; /* Aumenta o padding */
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px; /* Aumenta o raio da borda */
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease; /* Adiciona transição para o efeito hover */
+}
+
+button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05); /* Adiciona um leve efeito de escala no hover */
+}
+
+.error-msg {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+}
